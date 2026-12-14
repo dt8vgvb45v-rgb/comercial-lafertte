@@ -4,12 +4,10 @@ Todo lo que falta está escrito entre **[CORCHETES]**. Para encontrarlo, busca `
 
 ## 1. Datos de contacto (obligatorios antes de publicar)
 
-Ya están en el sitio: correo comercializadoralafertte@gmail.com, teléfono/WhatsApp +56 9 3545 4222, dirección (Av. Progreso 2000, Terminal Agropecuario, locales 26 a 28), más de 20 años de trayectoria y cobertura en toda la Región de Tarapacá. Faltan:
+Ya están en el sitio: correo comercializadoralafertte@gmail.com, teléfono/WhatsApp +56 9 3545 4222, dirección (Av. Progreso 2000, Terminal Agropecuario, locales 26 a 28), más de 20 años de trayectoria cobertura en toda la Región de Tarapacá y horario (lunes a domingo, 7:30 a 17:00). Faltan:
 
 | Marcador | Qué poner | Dónde aparece |
 |---|---|---|
-| `[HORARIO]` | Horario como lo leería un cliente. Ej: `Lunes a viernes, 8:30 a 18:00` | Contacto |
-| `[HORARIO: formato Mo-Fr 08:30-18:00]` | El mismo horario en formato para Google. Ej: `Mo-Fr 08:30-18:00` | Datos estructurados (bloque JSON-LD en el `<head>`) |
 | `[RAZÓN SOCIAL]` | Razón social legal | Footer, datos para Google |
 | `[DOMINIO]` | El dominio sin `.cl`. Ej: si es `lafertte.cl`, reemplaza `[DOMINIO]` por `lafertte` | `index.html`, `robots.txt`, `sitemap.xml` |
 
