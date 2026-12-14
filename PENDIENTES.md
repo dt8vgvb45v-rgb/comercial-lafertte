@@ -17,7 +17,7 @@ Ya están en el sitio: correo comercializadoralafertte@gmail.com, teléfono/What
 
 | Marcador | Qué hacer |
 |---|---|
-| Sección "Cómo trabajamos" (marcada `[VALIDAR]`) | Los 4 puntos son una propuesta. Dejar solo lo que realmente cumplen |
+| Sección "Cómo trabajamos" (marcada `[VALIDAR]`) | Los puntos son una propuesta. Dejar solo lo que realmente cumplen |
 
 ## 3. Formulario (Formspree)
 
