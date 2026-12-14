@@ -9,7 +9,7 @@ Sitio web informativo de **Comercial Lafertte**, distribuidora de Iquique, Chile
 
 ## Contenido
 - **Rubros:** abarrotes, confites, bebidas y otros productos. (También distribuyen cigarros, pero por decisión de la empresa no se mencionan en el sitio.)
-- **Marcas que distribuye (como texto, sin logos de terceros):** Carozzi, Coca-Cola, CCU, Pepsi, entre otras.
+- **Marcas en el sitio (con logo):** Carozzi, CCU y Nestlé.
 - **Clientes objetivo:** almacenes y minimarkets, empresas, minería de Tarapacá y sector público.
 - **Secciones sugeridas:** Inicio, Nosotros, Marcas, Clientes, Contacto.
 
