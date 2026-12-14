@@ -269,7 +269,7 @@ a:hover { color: var(--navy-deep); }
    <img src="assets/img/bodega.webp" alt="..." width="1600" height="1200" loading="lazy"> */
 
 /* ---------- Portada ---------- */
-.hero { padding: clamp(2.5rem, 6vw, 5rem) 0 0; }
+.hero { padding: clamp(2.5rem, 6vw, 5rem) 0 clamp(3.5rem, 7vw, 6rem); }
 
 .hero-grid {
   display: grid;
