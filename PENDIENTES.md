@@ -18,7 +18,6 @@ Ya están en el sitio: correo comercializadoralafertte@gmail.com, teléfono/What
 | Marcador | Qué hacer |
 |---|---|
 | `[OTRAS MARCAS]` | Agregar más marcas. Cada marca va en su propia línea `<li>Marca</li>` |
-| `[DETALLAR OTRAS LÍNEAS: ...]` | Describir qué incluye "Otros productos de consumo masivo" |
 | `[PLAZO: por ejemplo, el mismo día hábil]` | El plazo real de respuesta a cotizaciones |
 | Sección "Cómo trabajamos" (marcada `[VALIDAR]`) | Los 4 puntos son una propuesta. Dejar solo lo que realmente cumplen |
 
