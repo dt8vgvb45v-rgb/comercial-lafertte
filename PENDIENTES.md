@@ -21,7 +21,6 @@ Ya están en el sitio: correo comercializadoralafertte@gmail.com, teléfono/What
 | `[DETALLAR OTRAS LÍNEAS: ...]` | Describir qué incluye "Otros productos de consumo masivo" |
 | `[PLAZO: por ejemplo, el mismo día hábil]` | El plazo real de respuesta a cotizaciones |
 | Sección "Cómo trabajamos" (marcada `[VALIDAR]`) | Los 4 puntos son una propuesta. Dejar solo lo que realmente cumplen |
-| Sección "Nosotros" | Confirmar que la frase sobre relaciones de largo plazo con clientes y proveedores los representa |
 
 ## 3. Formulario (Formspree)
 
@@ -48,7 +47,7 @@ Cada espacio para foto es un bloque `<figure class="photo ...">` con su nombre. 
 | Foto | Proporción | Tamaño mínimo |
 |---|---|---|
 | Bodega (portada) | 4:3 | 1600 × 1200 px |
-| Equipo (Nosotros) | 4:5 | 1200 × 1500 px |
+| Equipo (Nosotros) | 4:3 | 1600 × 1200 px |
 | Camión de reparto (A quién abastecemos) | 3:2 | 1800 × 1200 px |
 
 En la foto de portada, quitar `loading="lazy"` para que cargue de inmediato.
