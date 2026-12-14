@@ -421,6 +421,8 @@ a:hover { color: var(--navy-deep); }
   color: var(--navy);
   border-bottom: 1px solid var(--line);
 }
+.brand-list .brand-logo { display: flex; align-items: center; }
+.brand-list .brand-logo img { height: clamp(1.7rem, 3vw, 2.4rem); width: auto; }
 .brand-list .brand-list-pending { color: var(--ink-soft); font-size: clamp(1.1rem, 2vw, 1.4rem); align-self: stretch; display: flex; align-items: center; }
 
 /* A quién abastecemos */
