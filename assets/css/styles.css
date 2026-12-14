@@ -642,6 +642,7 @@ a:hover { color: var(--navy-deep); }
 }
 
 /* ---------- WhatsApp flotante ---------- */
+.icon-wa { fill: currentColor; stroke: none; }
 .wa-float {
   position: fixed;
   right: 1.25rem;
@@ -649,23 +650,20 @@ a:hover { color: var(--navy-deep); }
   z-index: 40;
   display: inline-flex;
   align-items: center;
-  gap: .5rem;
-  padding: .7rem 1rem;
-  background: var(--white);
-  color: var(--navy);
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  font-size: .92rem;
-  font-weight: 600;
-  text-decoration: none;
-  box-shadow: 0 2px 10px rgba(38, 40, 43, .12);
-  transition: border-color .2s ease, transform .2s ease;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  background: #25d366;
+  color: #fff;
+  border-radius: 50%;
+  box-shadow: 0 2px 10px rgba(38, 40, 43, .18);
+  transition: transform .2s ease, box-shadow .2s ease;
 }
-.wa-float:hover { border-color: var(--navy); transform: translateY(-2px); }
-.wa-float .icon { color: var(--ocre-ink); }
+.wa-float:hover { color: #fff; transform: translateY(-2px); box-shadow: 0 4px 14px rgba(38, 40, 43, .22); }
+.wa-float .icon { width: 30px; height: 30px; }
 @media (max-width: 480px) {
-  .wa-float span { display: none; }
-  .wa-float { padding: .85rem; }
+  .wa-float { width: 52px; height: 52px; right: 1rem; bottom: 1rem; }
+  .wa-float .icon { width: 28px; height: 28px; }
 }
 
 /* ---------- Animación de entrada (sutil) ---------- */
