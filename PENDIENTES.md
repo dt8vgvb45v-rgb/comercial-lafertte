@@ -9,7 +9,6 @@ Todo lo que falta está escrito entre **[CORCHETES]**. Para encontrarlo, busca `
 | `[WHATSAPP_NUMERO]` | Número solo con dígitos, con código de país, sin `+` ni espacios. Ej: `56912345678` | Botones de WhatsApp, enlace de llamada |
 | `[TELÉFONO/WHATSAPP]` | El número como se lee. Ej: `+56 9 1234 5678` | Contacto, footer, datos para Google |
 | `[CORREO]` | Correo comercial. Ej: `ventas@lafertte.cl` | Contacto, footer, datos para Google |
-| `[DIRECCIÓN]` | Calle y número (la ciudad ya dice Iquique) | Contacto, datos para Google |
 | `[HORARIO]` | Horario como lo leería un cliente. Ej: `Lunes a viernes, 8:30 a 18:00` | Contacto |
 | `[HORARIO: formato Mo-Fr 08:30-18:00]` | El mismo horario en formato para Google. Ej: `Mo-Fr 08:30-18:00` | Datos estructurados (bloque JSON-LD en el `<head>`) |
 | `[RAZÓN SOCIAL]` | Razón social legal | Footer, datos para Google |
@@ -38,7 +37,7 @@ Todo lo que falta está escrito entre **[CORCHETES]**. Para encontrarlo, busca `
 
 ## 4. Mapa
 
-Buscar la dirección en Google Maps → Compartir → Insertar un mapa → copiar solo el enlace que va en `src="..."` y pegarlo en el `<iframe>` del mapa (está marcado con `[MAPA]` en un comentario). Hoy muestra Iquique en general.
+Ya apunta al Terminal Agropecuario, Avenida Progreso 2000. Si quieren el pin exacto de los locales 26 a 28: buscar el local en Google Maps → Compartir → Insertar un mapa → copiar solo el enlace que va en `src="..."` y pegarlo en el `<iframe>` del mapa.
 
 ## 5. Fotos
 

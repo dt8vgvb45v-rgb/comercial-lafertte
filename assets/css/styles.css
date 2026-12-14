@@ -529,6 +529,7 @@ a:hover { color: var(--navy-deep); }
 .contact-data dd { margin: 0; color: var(--white); }
 .contact-data a { color: var(--white); }
 .contact-data a:hover { color: var(--ocre-light); }
+.contact-data .map-link { display: inline-block; margin-top: .35rem; font-size: .92rem; color: var(--ocre-light); }
 
 .map {
   aspect-ratio: 16 / 10;
