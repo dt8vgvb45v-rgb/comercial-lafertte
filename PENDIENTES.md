@@ -4,11 +4,10 @@ Todo lo que falta está escrito entre **[CORCHETES]**. Para encontrarlo, busca `
 
 ## 1. Datos de contacto (obligatorios antes de publicar)
 
+Ya están en el sitio: correo comercializadoralafertte@gmail.com, teléfono/WhatsApp +56 9 3545 4222, dirección (Av. Progreso 2000, Terminal Agropecuario, locales 26 a 28), más de 20 años de trayectoria y cobertura en toda la Región de Tarapacá. Faltan:
+
 | Marcador | Qué poner | Dónde aparece |
 |---|---|---|
-| `[WHATSAPP_NUMERO]` | Número solo con dígitos, con código de país, sin `+` ni espacios. Ej: `56912345678` | Botones de WhatsApp, enlace de llamada |
-| `[TELÉFONO/WHATSAPP]` | El número como se lee. Ej: `+56 9 1234 5678` | Contacto, footer, datos para Google |
-| `[CORREO]` | Correo comercial. Ej: `ventas@lafertte.cl` | Contacto, footer, datos para Google |
 | `[HORARIO]` | Horario como lo leería un cliente. Ej: `Lunes a viernes, 8:30 a 18:00` | Contacto |
 | `[HORARIO: formato Mo-Fr 08:30-18:00]` | El mismo horario en formato para Google. Ej: `Mo-Fr 08:30-18:00` | Datos estructurados (bloque JSON-LD en el `<head>`) |
 | `[RAZÓN SOCIAL]` | Razón social legal | Footer, datos para Google |
@@ -18,12 +17,8 @@ Todo lo que falta está escrito entre **[CORCHETES]**. Para encontrarlo, busca `
 
 | Marcador | Qué hacer |
 |---|---|
-| `[ZONAS DE COBERTURA: ej. Alto Hospicio, Pozo Almonte]` y `[ZONAS DE COBERTURA]` | Escribir las zonas donde despachan |
-| `[AÑOS / DATO REAL: ...]` | Un dato real de trayectoria (desde cuándo operan, cómo partió). Si no quieren ponerlo, borrar la frase |
 | `[OTRAS MARCAS]` | Agregar más marcas. Cada marca va en su propia línea `<li>Marca</li>` |
 | `[DETALLAR OTRAS LÍNEAS: ...]` | Describir qué incluye "Otros productos de consumo masivo" |
-| `[CONFIRMAR: si entregan en faena o en un punto de acopio]` | Ajustar el texto de faenas mineras |
-| `[CONFIRMAR: modalidad de compra, ...]` | Ajustar el texto de instituciones públicas |
 | `[PLAZO: por ejemplo, el mismo día hábil]` | El plazo real de respuesta a cotizaciones |
 | Sección "Cómo trabajamos" (marcada `[VALIDAR]`) | Los 4 puntos son una propuesta. Dejar solo lo que realmente cumplen |
 | Sección "Nosotros" | Confirmar que la frase sobre relaciones de largo plazo con clientes y proveedores los representa |

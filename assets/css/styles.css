@@ -431,7 +431,8 @@ a:hover { color: var(--navy-deep); }
   align-items: start;
 }
 .clients-photo { margin-top: 4.5rem; }
-.clients-body h2 { margin-bottom: 2rem; max-width: 18ch; }
+.clients-body h2 { margin-bottom: 1rem; max-width: 18ch; }
+.clients-intro { margin-bottom: 2rem; }
 
 .client-list { list-style: none; margin: 0; padding: 0; counter-reset: c; }
 .client-list li {
