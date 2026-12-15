@@ -93,18 +93,6 @@ a:hover { color: var(--navy-deep); }
 .muted { color: var(--ink-soft); }
 .small { font-size: .9rem; }
 
-/* Etiqueta breve de la portada */
-.eyebrow {
-  display: inline-block;
-  font-size: .9rem;
-  font-weight: 600;
-  color: var(--navy);
-  background: var(--white);
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  padding: .35rem .9rem;
-  margin-bottom: 1.5rem;
-}
 
 /* ---------- Botones ---------- */
 .btn {
@@ -297,7 +285,6 @@ picture { display: block; }
   margin: 1.5rem 0 2rem;
 }
 .hero-actions { display: flex; flex-wrap: wrap; gap: .85rem; }
-.hero-note { margin: 1.75rem 0 0; font-size: .92rem; color: var(--ink-soft); }
 
 .hero-strip {
   list-style: none;
