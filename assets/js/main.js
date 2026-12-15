@@ -67,4 +67,18 @@
   } else {
     items.forEach(function (el) { el.classList.add("is-visible"); });
   }
+
+  /* Efecto que se repite al bajar o subir (logos de marcas) */
+  var replay = document.querySelectorAll(".js-replay");
+  if ("IntersectionObserver" in window) {
+    var ro = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.intersectionRatio >= 0.35) entry.target.classList.add("is-in");
+        else if (!entry.isIntersecting) entry.target.classList.remove("is-in");
+      });
+    }, { threshold: [0, 0.35] });
+    replay.forEach(function (el) { ro.observe(el); });
+  } else {
+    replay.forEach(function (el) { el.classList.add("is-in"); });
+  }
 })();

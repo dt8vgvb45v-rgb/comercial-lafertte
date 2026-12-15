@@ -435,6 +435,15 @@ picture { display: block; }
   .logo-ccu { height: 36px; }
   .logo-nestle { height: 62px; }
 }
+/* Efecto breve de los logos: se repite cada vez que la sección entra en pantalla, bajando o subiendo */
+.js .js-replay .brand-logo img {
+  opacity: 0;
+  transform: translateY(14px) scale(.96);
+  transition: opacity .5s ease, transform .5s cubic-bezier(.2, .7, .3, 1);
+}
+.js .js-replay .brand-logo:nth-child(2) img { transition-delay: .1s; }
+.js .js-replay .brand-logo:nth-child(3) img { transition-delay: .2s; }
+.js .js-replay.is-in .brand-logo img { opacity: 1; transform: none; }
 .brand-list .brand-list-pending { color: var(--ink-soft); font-size: clamp(1.1rem, 2vw, 1.4rem); align-self: stretch; display: flex; align-items: center; }
 
 /* A quién abastecemos */
@@ -593,6 +602,7 @@ picture { display: block; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
   .js .reveal { opacity: 1; transform: none; }
+  .js .js-replay .brand-logo img { opacity: 1; transform: none; }
 }
 
 /* Foco visible sobre fondos azules */
