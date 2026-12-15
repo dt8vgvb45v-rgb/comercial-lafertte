@@ -350,7 +350,7 @@ picture { display: block; }
 }
 .about-head { grid-area: head; max-width: 44rem; }
 .about-photo { grid-area: photo; }
-.about-body { grid-area: body; padding-top: .5rem; font-size: 1.25rem; line-height: 1.6; }
+.about-body { grid-area: body; align-self: center; font-size: 1.25rem; line-height: 1.6; }
 
 .facts {
   margin: 2.5rem 0 0;
