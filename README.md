@@ -38,6 +38,8 @@ Ver **PENDIENTES.md**: lista de todos los marcadores `[ENTRE CORCHETES]`, el map
 - `index.html`: el sitio (una sola página).
 - `assets/css/styles.css`: estilos. Colores y tipografías al inicio del archivo.
 - `assets/js/main.js`: menú móvil, enlaces de WhatsApp y animaciones.
+- `assets/fonts/`: tipografías Lora y Plus Jakarta Sans (licencia SIL OFL), alojadas en el mismo sitio para no depender de Google Fonts.
+- `assets/img/`: fotos en .avif (la más liviana), .webp y .jpg; el navegador elige la que soporta. Los logos de marcas van en .webp con respaldo .png.
 - `assets/img/og-comercial-lafertte.png`: imagen que se ve al compartir el enlace en redes y WhatsApp.
 - `favicon.ico`, `favicon-32x32.png`, `apple-touch-icon.png`, `assets/icons/`: íconos generados desde el logo.
 - `robots.txt`, `sitemap.xml`, `site.webmanifest`, `404.html`, `_headers` (Cloudflare).
