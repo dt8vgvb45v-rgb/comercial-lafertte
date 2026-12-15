@@ -269,7 +269,7 @@ picture { display: block; }
   display: flex; align-items: center; justify-content: center;
   aspect-ratio: 3 / 2;
 }
-.logo-panel img { width: 62%; height: auto; }
+.logo-panel img { width: 80%; max-width: 420px; height: auto; }
 .photo-img { display: block; width: 100%; height: auto; border-radius: var(--radius); object-fit: cover; }
 .photo--4x3 { aspect-ratio: 4 / 3; }
 .photo--4x5 { aspect-ratio: 4 / 5; }
