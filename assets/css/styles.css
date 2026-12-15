@@ -468,12 +468,29 @@ picture { display: block; }
   display: grid;
   grid-template-columns: 1fr 1.05fr;
   gap: clamp(2.5rem, 6vw, 5rem);
-  align-items: start;
+  align-items: stretch;
 }
 .contact h2 { color: var(--white); margin-bottom: 1.25rem; }
 .contact-lead { font-size: 1.1rem; max-width: 30rem; color: #d5dbea; }
 
-.contact-data { margin: 2.25rem 0; border-top: 1px solid rgba(255,255,255,.18); }
+/* Enlace sutil a WhatsApp */
+.contact-wa {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  margin-top: 1.25rem;
+  padding: .55rem 1rem;
+  border: 1px solid rgba(255,255,255,.35);
+  border-radius: var(--radius);
+  color: var(--white);
+  font-weight: 600;
+  font-size: .98rem;
+  text-decoration: none;
+  transition: background-color .2s ease, border-color .2s ease;
+}
+.contact-wa:hover { color: var(--white); background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.6); }
+
+.contact-data { margin: 2.25rem 0 0; border-top: 1px solid rgba(255,255,255,.18); }
 .contact-data > div {
   display: grid;
   grid-template-columns: 11rem 1fr;
@@ -488,7 +505,7 @@ picture { display: block; }
 .contact-data .map-link { display: inline-block; margin-top: .35rem; font-size: .92rem; color: var(--ocre-light); }
 
 .map {
-  aspect-ratio: 16 / 10;
+  min-height: 420px;
   border-radius: var(--radius-lg);
   overflow: hidden;
   background: var(--navy-deep);
@@ -505,53 +522,11 @@ picture { display: block; }
 }
 .map-fallback-cta { color: var(--ocre-light); font-weight: 600; text-decoration: underline; }
 
-.contact-form-wrap {
-  background: var(--white);
-  color: var(--ink);
-  border-radius: var(--radius-lg);
-  box-shadow: 0 1px 2px rgba(24, 24, 27, .06), 0 12px 32px rgba(5, 29, 82, .25);
-  padding: clamp(1.5rem, 4vw, 2.75rem);
-}
-.form-title { font-size: 1.6rem; font-weight: 600; margin-bottom: .35rem; }
-.form-hint { font-size: .95rem; color: var(--ink-soft); margin-bottom: 1.5rem; }
-.form-trust { font-size: .88rem; color: var(--ink-soft); margin: 1rem 0 0; }
-
-.field { display: flex; flex-direction: column; gap: .4rem; margin-bottom: 1.1rem; }
-.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1rem; }
-.field label { font-size: .92rem; font-weight: 600; color: var(--ink); }
-.field input,
-.field textarea {
-  width: 100%;
-  font: inherit;
-  font-size: 1rem;
-  color: var(--ink);
-  background: var(--gray);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: .75rem .85rem;
-  transition: border-color .2s ease, background-color .2s ease;
-}
-.field textarea { resize: vertical; min-height: 8rem; }
-.field input:focus,
-.field textarea:focus { outline: none; border-color: var(--navy); background: var(--white); box-shadow: 0 0 0 3px rgba(7,41,113,.15); }
-.field input::placeholder,
-.field textarea::placeholder { color: #85878c; }
-.field [aria-invalid="true"] { border-color: #a3261b; }
-.field-error { font-size: .85rem; color: #a3261b; }
-
-.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
-
-.form-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
-.form-actions .btn { flex: 1 1 auto; white-space: nowrap; }
-.form-status { margin: 1.1rem 0 0; font-size: .95rem; min-height: 1.5em; }
-.form-status.is-ok { color: #1f6b3a; }
-.form-status.is-error { color: #a3261b; }
-
 @media (max-width: 900px) {
   .contact-grid { grid-template-columns: 1fr; }
+  .map { min-height: 0; aspect-ratio: 16 / 10; }
 }
 @media (max-width: 520px) {
-  .field-row { grid-template-columns: 1fr; }
   .contact-data > div { grid-template-columns: 1fr; gap: .15rem; }
 }
 
@@ -623,4 +598,3 @@ picture { display: block; }
 /* Foco visible sobre fondos azules */
 .contact :focus-visible,
 .site-footer :focus-visible { outline-color: var(--white); }
-.contact-form-wrap :focus-visible { outline-color: var(--navy); }

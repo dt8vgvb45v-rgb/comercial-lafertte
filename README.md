@@ -5,7 +5,7 @@ Sitio web informativo de **Comercial Lafertte**, distribuidora de Iquique, Chile
 ## Objetivo
 - Aparecer en Google al buscar el nombre de la empresa y "distribuidora Iquique".
 - Mostrar las marcas y los productos que distribuye y los datos de contacto para empresas y posibles clientes.
-- No es una tienda: no hay ventas en línea. El contacto es por WhatsApp, teléfono, correo y formulario de cotización.
+- No es una tienda: no hay ventas en línea. El contacto es por WhatsApp (canal principal), teléfono y correo. No hay formulario: por decisión de la empresa, las consultas van directo a WhatsApp.
 
 ## Contenido
 - **Rubros:** abarrotes, confites, bebidas y otros productos. (También distribuyen cigarros, pero por decisión de la empresa no se mencionan en el sitio.)
@@ -32,12 +32,12 @@ Sitio web informativo de **Comercial Lafertte**, distribuidora de Iquique, Chile
 - desde esta carpeta, ejecutar `python3 -m http.server 8000` y entrar a http://localhost:8000
 
 ## Datos pendientes y publicación
-Ver **PENDIENTES.md**: lista de todos los marcadores `[ENTRE CORCHETES]`, cómo activar el formulario (Formspree), el mapa, las fotos y cómo publicar con dominio .cl.
+Ver **PENDIENTES.md**: lista de todos los marcadores `[ENTRE CORCHETES]`, el mapa, las fotos y cómo publicar con dominio .cl.
 
 ## Estructura
 - `index.html`: el sitio (una sola página).
 - `assets/css/styles.css`: estilos. Colores y tipografías al inicio del archivo.
-- `assets/js/main.js`: menú móvil, enlaces de WhatsApp, formulario y animaciones.
+- `assets/js/main.js`: menú móvil, enlaces de WhatsApp y animaciones.
 - `assets/img/og-comercial-lafertte.png`: imagen que se ve al compartir el enlace en redes y WhatsApp.
 - `favicon.ico`, `favicon-32x32.png`, `apple-touch-icon.png`, `assets/icons/`: íconos generados desde el logo.
 - `robots.txt`, `sitemap.xml`, `site.webmanifest`, `404.html`, `_headers` (Cloudflare).
