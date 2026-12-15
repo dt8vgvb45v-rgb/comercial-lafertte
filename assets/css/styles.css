@@ -255,7 +255,8 @@ a:hover { color: var(--navy-deep); }
   border-radius: var(--radius);
   color: var(--ink-soft);
 }
-.photo-img { width: 100%; height: auto; border-radius: var(--radius); object-fit: cover; }
+picture { display: block; }
+.photo-img { display: block; width: 100%; height: auto; border-radius: var(--radius); object-fit: cover; }
 .photo--4x3 { aspect-ratio: 4 / 3; }
 .photo--4x5 { aspect-ratio: 4 / 5; }
 .photo--3x2 { aspect-ratio: 3 / 2; }

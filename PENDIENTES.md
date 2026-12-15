@@ -30,22 +30,7 @@ Ya apunta al Terminal Agropecuario, Avenida Progreso 2000. Si quieren el pin exa
 
 ## 5. Fotos
 
-Cada espacio para foto es un bloque `<figure class="photo ...">` con su nombre. Para reemplazarlo:
-
-1. Guardar la foto en `assets/img/` (idealmente en formato `.webp` o `.jpg`, menos de 300 KB).
-2. Reemplazar el bloque `<figure ...>...</figure>` completo por:
-
-```html
-<img class="photo-img" src="assets/img/bodega.jpg" alt="Bodega de Comercial Lafertte en Iquique" width="1600" height="1200" loading="lazy">
-```
-
-| Foto | Proporción | Tamaño mínimo |
-|---|---|---|
-| Bodega (portada) | 4:3 | 1600 × 1200 px |
-| Equipo (Nosotros) | 4:3 | 1600 × 1200 px |
-| Camión de reparto (A quién abastecemos) | 3:2 | 1800 × 1200 px |
-
-En la foto de portada, quitar `loading="lazy"` para que cargue de inmediato.
+Ya están puestas tres fotos reales (en `assets/img/`, en formato .webp y .jpg): pallets en el patio (portada), camión rampla (Nosotros) y camión cargado (A quién abastecemos). Para cambiar una, reemplaza el archivo manteniendo el mismo nombre y proporción (4:3, 4:3 y 3:2).
 
 ## 6. Publicar con dominio .cl
 
