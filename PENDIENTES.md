@@ -30,7 +30,7 @@ Ya apunta al Terminal Agropecuario, Avenida Progreso 2000. Si quieren el pin exa
 
 ## 5. Fotos
 
-Ya están puestas tres fotos reales (en `assets/img/`, en formato .webp y .jpg): pallets en el patio (portada), camión rampla (Nosotros) y camión cargado (A quién abastecemos). Para cambiar una, reemplaza el archivo manteniendo el mismo nombre y proporción (4:3, 4:3 y 3:2).
+Ya están puestas dos fotos reales (en `assets/img/`, en formato .webp y .jpg): pallets en el patio (portada) y camión rampla (Nosotros, con las personas borradas). En "A quién abastecemos" va el logo. Para cambiar una foto, reemplaza el archivo manteniendo el mismo nombre y proporción 4:3.
 
 ## 6. Publicar con dominio .cl
 

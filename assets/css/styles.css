@@ -256,6 +256,20 @@ a:hover { color: var(--navy-deep); }
   color: var(--ink-soft);
 }
 picture { display: block; }
+/* Marco de las fotos */
+.photo-frame {
+  background: var(--white);
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  box-shadow: 0 1px 2px rgba(38, 40, 43, .05), 0 10px 28px rgba(38, 40, 43, .09);
+}
+.photo-frame .photo-img { border-radius: 2px; }
+.logo-panel {
+  display: flex; align-items: center; justify-content: center;
+  aspect-ratio: 3 / 2;
+}
+.logo-panel img { width: 62%; height: auto; }
 .photo-img { display: block; width: 100%; height: auto; border-radius: var(--radius); object-fit: cover; }
 .photo--4x3 { aspect-ratio: 4 / 3; }
 .photo--4x5 { aspect-ratio: 4 / 5; }
