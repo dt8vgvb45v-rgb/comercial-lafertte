@@ -94,7 +94,7 @@
             track.appendChild(c);
           });
         }
-        box.style.setProperty("--brand-dur", Math.round(setWidth * copies / 45) + "s");
+        box.style.setProperty("--brand-dur", Math.round(setWidth * copies / 70) + "s");
         box.classList.add("is-ready");
         lastWidth = box.clientWidth;
         built = true;
