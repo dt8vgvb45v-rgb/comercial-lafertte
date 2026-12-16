@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://[DOMINIO].cl/sitemap.xml
+Sitemap: https://comercializadoralafertte.cl/sitemap.xml

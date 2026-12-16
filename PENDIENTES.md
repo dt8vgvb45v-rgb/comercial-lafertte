@@ -1,14 +1,10 @@
 # Datos pendientes del sitio
 
-Todo lo que falta está escrito entre **[CORCHETES]**. Para encontrarlo, busca `[` en `index.html` (y en `robots.txt` y `sitemap.xml` para el dominio). Usa "Buscar y reemplazar todo" del editor: así se cambia en todos los lugares a la vez.
+Lo que falta por validar está marcado en `index.html` con un comentario `[VALIDAR]`.
 
-## 1. Datos de contacto (obligatorios antes de publicar)
+## 1. Datos del sitio
 
-Ya están en el sitio: correo comercializadoralafertte@gmail.com, teléfono/WhatsApp +56 9 3545 4222, dirección (Av. Progreso 2000, Terminal Agropecuario, locales 26 a 28), más de 20 años de trayectoria, cobertura en toda la Región de Tarapacá y horario (lunes a domingo, 7:30 a 17:00). Faltan:
-
-| Marcador | Qué poner | Dónde aparece |
-|---|---|---|
-| `[DOMINIO]` | El dominio sin `.cl`. Ej: si es `lafertte.cl`, reemplaza `[DOMINIO]` por `lafertte` | `index.html`, `robots.txt`, `sitemap.xml` |
+Ya están en el sitio: dominio **comercializadoralafertte.cl**, correo comercializadoralafertte@gmail.com, teléfono/WhatsApp +56 9 3545 4222, dirección (Av. Progreso 2000, Terminal Agropecuario, locales 26 a 28), más de 20 años de trayectoria, cobertura en toda la Región de Tarapacá y horario (lunes a domingo, 7:30 a 17:00).
 
 ## 2. Textos para validar o completar
 
