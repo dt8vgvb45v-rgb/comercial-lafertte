@@ -415,6 +415,7 @@ picture { display: block; }
 }
 .brand-pause::before { content: ""; width: 9px; height: 11px; border-left: 3px solid currentColor; border-right: 3px solid currentColor; box-sizing: border-box; }
 .brand-pause.is-paused::before { width: 0; height: 0; border: 0; border-left: 9px solid currentColor; border-top: 6px solid transparent; border-bottom: 6px solid transparent; }
+.brand-pause[hidden] { display: none; }
 .brand-pause:hover { color: var(--navy); text-decoration: underline; text-underline-offset: 3px; }
 .brand-carousel {
   margin: 2.5rem 0 1.75rem;
@@ -427,14 +428,20 @@ picture { display: block; }
   display: flex; flex-wrap: wrap; justify-content: center;
 }
 .brand-logo {
-  flex: 0 0 240px;
+  flex: 0 0 250px;
   display: flex; align-items: center; justify-content: center;
-  height: 150px; padding: 0 1.5rem;
+  height: 150px; padding: 0 1rem;
 }
-.brand-logo img { width: auto; max-width: 100%; }
+.brand-logo img { width: auto; max-width: 100%; object-fit: contain; }
+/* Alturas calculadas para que cada logo ocupe una superficie parecida */
 .logo-carozzi { height: 42px; }
 .logo-ccu { height: 58px; }
 .logo-nestle { height: 96px; }
+.logo-costa { height: 54px; }
+.logo-ambrosoli { height: 46px; }
+.logo-arcor { height: 72px; }
+.logo-evercrisp { height: 54px; }
+.logo-colombina { height: 56px; }
 /* Con JavaScript los logos avanzan en una sola fila, sin cortes */
 .brand-carousel.is-ready {
   -webkit-mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent);
@@ -450,10 +457,15 @@ picture { display: block; }
 .brand-carousel.is-ready.is-running.is-paused .brand-track { animation-play-state: paused; }
 @keyframes brand-scroll { to { transform: translateX(-50%); } }
 @media (max-width: 600px) {
-  .brand-logo { flex-basis: 170px; height: 110px; padding: 0 1rem; }
+  .brand-logo { flex-basis: 170px; height: 110px; padding: 0 .75rem; }
   .logo-carozzi { height: 26px; }
   .logo-ccu { height: 36px; }
   .logo-nestle { height: 62px; }
+  .logo-costa { height: 34px; }
+  .logo-ambrosoli { height: 28px; }
+  .logo-arcor { height: 45px; }
+  .logo-evercrisp { height: 34px; }
+  .logo-colombina { height: 35px; }
 }
 /* Efecto breve al entrar en pantalla, bajando o subiendo */
 .js .js-replay.brand-carousel {
