@@ -1,5 +1,22 @@
-# Cabeceras para Cloudflare Pages (GitHub Pages ignora este archivo)
-/assets/*
+# Cabeceras para Cloudflare (Workers y Pages leen este archivo)
+# Estilos y JavaScript: el navegador consulta si hay versión nueva en cada visita.
+/assets/css/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/assets/js/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+# Fotos, logos, íconos y fuentes: se guardan 7 días.
+/assets/img/*
+  Cache-Control: public, max-age=604800
+
+/assets/logo/*
+  Cache-Control: public, max-age=604800
+
+/assets/icons/*
+  Cache-Control: public, max-age=604800
+
+/assets/fonts/*
   Cache-Control: public, max-age=604800
 
 /*
