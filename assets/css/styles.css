@@ -34,6 +34,8 @@
   --ink: #18181b;
   --ink-soft: #52525b;
   --line: #e5e7eb;
+  --tint: #eef2f9;          /* azul marino muy claro, intercalado con blanco */
+  --tint-line: #d3dbeb;
 
   --font-title: "Lora", Georgia, "Times New Roman", serif;
   --font-body: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
@@ -134,6 +136,9 @@ a:hover { color: var(--navy-deep); }
 .btn-outline { background: transparent; color: var(--navy); border-color: var(--navy); }
 .btn-outline:hover { background: var(--navy); color: var(--white); }
 
+/* Lo marcado con el atributo hidden no se muestra nunca */
+[hidden] { display: none !important; }
+
 .icon {
   width: 1.15em;
   height: 1.15em;
@@ -178,6 +183,17 @@ a:hover { color: var(--navy-deep); }
 }
 .site-nav ul a:hover { color: var(--navy); border-bottom-color: var(--ocre); }
 .nav-cta { min-height: 42px; padding: .55rem 1.1rem; font-size: .95rem; }
+/* Redes sociales en el menú: solo íconos */
+.site-nav .nav-social { gap: .35rem; margin-right: -.5rem; }
+.site-nav .nav-social a {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 38px; height: 38px; padding: 0; border: 0; border-radius: var(--radius);
+  color: var(--ink);
+}
+.site-nav .nav-social a:hover { color: var(--navy); background: var(--gray); }
+.icon-social { width: 20px; height: 20px; fill: currentColor; stroke: none; flex: none; }
+.icon-ig { fill: none; stroke: currentColor; stroke-width: 2; }
+.icon-ig .icon-ig-dot { fill: currentColor; stroke: none; }
 
 .nav-toggle {
   display: none;
@@ -209,7 +225,7 @@ a:hover { color: var(--navy-deep); }
 .nav-toggle[aria-expanded="true"] .nav-toggle-bars::before { transform: translateY(6px) rotate(45deg); }
 .nav-toggle[aria-expanded="true"] .nav-toggle-bars::after { transform: translateY(-6px) rotate(-45deg); }
 
-@media (max-width: 960px) {
+@media (max-width: 1080px) {
   .nav-toggle { display: inline-flex; }
   .site-nav {
     position: absolute;
@@ -233,6 +249,9 @@ a:hover { color: var(--navy-deep); }
     font-size: 1.05rem;
   }
   .site-nav ul a:hover { border-bottom-color: var(--line); }
+  .site-nav .nav-social { flex-direction: row; gap: .5rem; margin: 1rem 0 0 -.6rem; }
+  .site-nav .nav-social a { width: 44px; height: 44px; padding: 0; border-bottom: 0; }
+  .site-nav .nav-social .icon-social { width: 24px; height: 24px; }
   .nav-cta { margin-top: 1.25rem; min-height: 50px; }
 }
 
@@ -340,6 +359,7 @@ picture { display: block; }
 /* ---------- Secciones ---------- */
 .section { padding: var(--section-y) 0; }
 .section--white { background: var(--white); }
+.section--tint { background: var(--tint); --line: var(--tint-line); }
 
 .prose p { max-width: 38rem; }
 
@@ -399,6 +419,13 @@ picture { display: block; }
 }
 .index-list h3 { margin-bottom: .35rem; }
 .index-list p { margin: 0; color: var(--ink-soft); }
+.product-wa {
+  display: inline-flex; align-items: center; gap: .45rem;
+  margin-top: .7rem; font-size: .92rem; font-weight: 600;
+  color: var(--navy); text-decoration: none;
+}
+.product-wa .icon-social { width: 17px; height: 17px; }
+.product-wa:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 @media (max-width: 860px) {
   .split { grid-template-columns: 1fr; }
@@ -406,50 +433,73 @@ picture { display: block; }
 }
 
 /* Marcas */
-.brand-list {
-  list-style: none;
-  margin: 2.5rem 0 1.75rem;
-  padding: 0;
-  display: flex;
-  flex-wrap: wrap;
-  border-top: 1px solid var(--line);
+/* Carrusel de marcas: misma superficie visual para cada logo */
+.brands-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.brand-pause {
+  display: inline-flex; align-items: center; gap: .45rem;
+  padding: .35rem .2rem; border: 0; background: none;
+  font: inherit; font-size: .9rem; color: var(--ink-soft); cursor: pointer;
 }
-.brand-list li {
-  flex: 1 1 200px;
-  padding: 1.6rem 1.5rem 1.6rem 0;
-  font-family: var(--font-title);
-  font-size: clamp(1.6rem, 3vw, 2.3rem);
-  font-weight: 500;
-  color: var(--navy);
+.brand-pause::before { content: ""; width: 9px; height: 11px; border-left: 3px solid currentColor; border-right: 3px solid currentColor; box-sizing: border-box; }
+.brand-pause.is-paused::before { width: 0; height: 0; border: 0; border-left: 9px solid currentColor; border-top: 6px solid transparent; border-bottom: 6px solid transparent; }
+.brand-pause:hover { color: var(--navy); text-decoration: underline; text-underline-offset: 3px; }
+.brand-carousel {
+  margin: 2.5rem 0 1.75rem;
+  overflow: hidden;
+  border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
 }
-/* Logos de marcas: misma superficie visual para cada uno */
-.brand-list--logos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.brand-list--logos .brand-logo {
+.brand-track {
+  list-style: none; margin: 0; padding: 0;
+  display: flex; flex-wrap: wrap; justify-content: center;
+}
+.brand-logo {
+  flex: 0 0 250px;
   display: flex; align-items: center; justify-content: center;
   height: 150px; padding: 0 1rem;
 }
-.brand-list--logos .brand-logo + .brand-logo { border-left: 1px solid var(--line); }
-.brand-list--logos img { width: auto; max-width: 100%; }
+.brand-logo img { width: auto; max-width: 100%; object-fit: contain; }
+/* Alturas calculadas para que cada logo ocupe una superficie parecida */
 .logo-carozzi { height: 42px; }
 .logo-ccu { height: 58px; }
 .logo-nestle { height: 96px; }
+.logo-costa { height: 54px; }
+.logo-ambrosoli { height: 46px; }
+.logo-arcor { height: 72px; }
+.logo-evercrisp { height: 54px; }
+.logo-colombina { height: 56px; }
+/* Con JavaScript los logos avanzan en una sola fila, sin cortes */
+.brand-carousel.is-ready {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent);
+}
+.brand-carousel.is-ready .brand-track {
+  flex-wrap: nowrap; justify-content: flex-start; width: max-content;
+  animation: brand-scroll var(--brand-dur, 40s) linear infinite;
+  animation-play-state: paused;
+}
+.brand-carousel.is-ready.is-running .brand-track { animation-play-state: running; }
+.brand-carousel.is-ready.is-running:hover .brand-track,
+.brand-carousel.is-ready.is-running.is-paused .brand-track { animation-play-state: paused; }
+@keyframes brand-scroll { to { transform: translateX(-50%); } }
 @media (max-width: 600px) {
-  .brand-list--logos .brand-logo { height: 110px; padding: 0 .5rem; }
+  .brand-logo { flex-basis: 170px; height: 110px; padding: 0 .75rem; }
   .logo-carozzi { height: 26px; }
   .logo-ccu { height: 36px; }
   .logo-nestle { height: 62px; }
+  .logo-costa { height: 34px; }
+  .logo-ambrosoli { height: 28px; }
+  .logo-arcor { height: 45px; }
+  .logo-evercrisp { height: 34px; }
+  .logo-colombina { height: 35px; }
 }
-/* Efecto breve de los logos: se repite cada vez que la sección entra en pantalla, bajando o subiendo */
-.js .js-replay .brand-logo img {
+/* Efecto breve al entrar en pantalla, bajando o subiendo */
+.js .js-replay.brand-carousel {
   opacity: 0;
-  transform: translateY(14px) scale(.96);
+  transform: translateY(14px);
   transition: opacity .5s ease, transform .5s cubic-bezier(.2, .7, .3, 1);
 }
-.js .js-replay .brand-logo:nth-child(2) img { transition-delay: .1s; }
-.js .js-replay .brand-logo:nth-child(3) img { transition-delay: .2s; }
-.js .js-replay.is-in .brand-logo img { opacity: 1; transform: none; }
-.brand-list .brand-list-pending { color: var(--ink-soft); font-size: clamp(1.1rem, 2vw, 1.4rem); align-self: stretch; display: flex; align-items: center; }
+.js .js-replay.brand-carousel.is-in { opacity: 1; transform: none; }
 
 /* A quién abastecemos */
 .clients-grid {
@@ -562,6 +612,12 @@ picture { display: block; }
 }
 .footer-name { font-family: var(--font-title); font-size: 1.3rem; color: var(--white); margin-bottom: .5rem; }
 .footer-links { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
+.footer-social { list-style: none; margin: 1rem 0 0 -.5rem; padding: 0; display: flex; gap: .25rem; }
+.footer-social a {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 40px; height: 40px; border-radius: var(--radius);
+}
+.footer-social a:hover { color: var(--white); background: rgba(255,255,255,.08); }
 .footer-bottom { padding-top: 1.5rem; font-size: .85rem; color: #9aa6c4; }
 .footer-bottom p { margin: 0; }
 
@@ -607,7 +663,7 @@ picture { display: block; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
   .js .reveal { opacity: 1; transform: none; }
-  .js .js-replay .brand-logo img { opacity: 1; transform: none; }
+  .js .js-replay.brand-carousel { opacity: 1; transform: none; }
 }
 
 /* Foco visible sobre fondos azules */

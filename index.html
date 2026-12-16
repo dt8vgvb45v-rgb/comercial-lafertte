@@ -65,7 +65,11 @@
       { "@type": "City", "name": "Iquique" },
       { "@type": "AdministrativeArea", "name": "Región de Tarapacá" }
     ],
-    "knowsAbout": ["Distribución de abarrotes", "Bebidas", "Confites", "Productos de consumo masivo"]
+    "knowsAbout": ["Distribución de abarrotes", "Bebidas", "Confites", "Productos de consumo masivo"],
+    "sameAs": [
+      "https://www.facebook.com/comercializadoralafertte/",
+      "https://www.instagram.com/comercial_lafertte/"
+    ]
   }
   </script>
 </head>
@@ -90,6 +94,11 @@
           <li><a href="#productos">Qué comercializamos</a></li>
           <li><a href="#marcas">Marcas</a></li>
           <li><a href="#como-trabajamos">Cómo trabajamos</a></li>
+        </ul>
+        <ul class="nav-social">
+          <li><a href="https://www.facebook.com/comercializadoralafertte/" target="_blank" rel="noopener" aria-label="Facebook de Comercial Lafertte"><svg class="icon icon-social" aria-hidden="true" viewBox="0 0 24 24"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a></li>
+          <li><a href="https://www.instagram.com/comercial_lafertte/" target="_blank" rel="noopener" aria-label="Instagram de Comercial Lafertte"><svg class="icon icon-social icon-ig" aria-hidden="true" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.3"/><circle class="icon-ig-dot" cx="17.6" cy="6.4" r="1.2"/></svg></a></li>
+          <li><a class="js-whatsapp" href="https://wa.me/56935454222" data-wa-text="Hola, quiero hacer una consulta a Comercial Lafertte." target="_blank" rel="noopener" aria-label="WhatsApp de Comercial Lafertte"><svg class="icon icon-social" aria-hidden="true" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a></li>
         </ul>
         <a class="btn btn-primary nav-cta" href="#contacto">Contacto comercial</a>
       </nav>
@@ -121,7 +130,7 @@
     </section>
 
     <!-- NOSOTROS -->
-    <section class="section section--white" id="nosotros" aria-labelledby="nosotros-titulo">
+    <section class="section section--tint" id="nosotros" aria-labelledby="nosotros-titulo">
       <div class="container about-grid">
         <div class="about-head">
           <h2 id="nosotros-titulo">Una empresa familiar de Iquique.</h2>
@@ -140,7 +149,7 @@
     </section>
 
     <!-- QUÉ COMERCIALIZAMOS -->
-    <section class="section" id="productos" aria-labelledby="productos-titulo">
+    <section class="section section--white" id="productos" aria-labelledby="productos-titulo">
       <div class="container split">
         <div class="split-head">
           <h2 id="productos-titulo">Productos de consumo masivo para abastecer a tu empresa.</h2>
@@ -151,39 +160,52 @@
           <li>
             <h3>Abarrotes</h3>
             <p>Pastas, arroz, aceite, harina, azúcar, conservas y todo lo básico de despensa.</p>
+            <a class="product-wa js-whatsapp" href="https://wa.me/56935454222" data-wa-text="Hola, quiero cotizar abarrotes." target="_blank" rel="noopener"><svg class="icon icon-social" aria-hidden="true" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</a>
           </li>
           <li>
             <h3>Bebidas</h3>
             <p>Gaseosas, aguas y jugos en distintos formatos.</p>
+            <a class="product-wa js-whatsapp" href="https://wa.me/56935454222" data-wa-text="Hola, quiero cotizar bebidas." target="_blank" rel="noopener"><svg class="icon icon-social" aria-hidden="true" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</a>
           </li>
           <li>
             <h3>Confites</h3>
             <p>Chocolates, galletas, golosinas y snacks.</p>
+            <a class="product-wa js-whatsapp" href="https://wa.me/56935454222" data-wa-text="Hola, quiero cotizar confites." target="_blank" rel="noopener"><svg class="icon icon-social" aria-hidden="true" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</a>
           </li>
           <li>
             <h3>Aseo, lácteos y más</h3>
             <p>Artículos de aseo, lácteos y otros productos de consumo masivo.</p>
+            <a class="product-wa js-whatsapp" href="https://wa.me/56935454222" data-wa-text="Hola, quiero cotizar productos de aseo, lácteos u otros." target="_blank" rel="noopener"><svg class="icon icon-social" aria-hidden="true" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Consultar por WhatsApp</a>
           </li>
         </ul>
       </div>
     </section>
 
     <!-- MARCAS -->
-    <section class="section section--white" id="marcas" aria-labelledby="marcas-titulo">
+    <section class="section section--tint" id="marcas" aria-labelledby="marcas-titulo">
       <div class="container">
         <div class="brands-head">
           <h2 id="marcas-titulo">Algunas de las marcas que distribuimos</h2>
+          <button class="brand-pause" type="button" hidden>Pausar</button>
         </div>
-        <ul class="brand-list brand-list--logos js-replay">
-          <li class="brand-logo"><picture><source srcset="assets/img/marcas/carozzi.webp" type="image/webp"><img class="logo-carozzi" src="assets/img/marcas/carozzi.png" alt="Carozzi" width="499" height="98" loading="lazy"></picture></li>
-          <li class="brand-logo"><picture><source srcset="assets/img/marcas/ccu.webp" type="image/webp"><img class="logo-ccu" src="assets/img/marcas/ccu.png" alt="CCU" width="538" height="200" loading="lazy"></picture></li>
-          <li class="brand-logo"><picture><source srcset="assets/img/marcas/nestle.webp" type="image/webp"><img class="logo-nestle" src="assets/img/marcas/nestle.png" alt="Nestlé" width="309" height="320" loading="lazy"></picture></li>
-        </ul>
+        <!-- Carrusel: para agregar una marca, copia una línea <li> y cambia el logo. Sin JavaScript se ven fijas. -->
+        <div class="brand-carousel js-carousel js-replay">
+          <ul class="brand-track">
+            <li class="brand-logo"><picture><source srcset="assets/img/marcas/carozzi.webp" type="image/webp"><img class="logo-carozzi" src="assets/img/marcas/carozzi.png" alt="Carozzi" width="499" height="98" loading="lazy"></picture></li>
+            <li class="brand-logo"><picture><source srcset="assets/img/marcas/costa.webp" type="image/webp"><img class="logo-costa" src="assets/img/marcas/costa.png" alt="Costa" width="253" height="91" loading="lazy"></picture></li>
+            <li class="brand-logo"><picture><source srcset="assets/img/marcas/ambrosoli.webp" type="image/webp"><img class="logo-ambrosoli" src="assets/img/marcas/ambrosoli.png" alt="Ambrosoli" width="329" height="76" loading="lazy"></picture></li>
+            <li class="brand-logo"><picture><source srcset="assets/img/marcas/arcor.webp" type="image/webp"><img class="logo-arcor" src="assets/img/marcas/arcor.png" alt="Arcor" width="271" height="193" loading="lazy"></picture></li>
+            <li class="brand-logo"><picture><source srcset="assets/img/marcas/ccu.webp" type="image/webp"><img class="logo-ccu" src="assets/img/marcas/ccu.png" alt="CCU" width="538" height="200" loading="lazy"></picture></li>
+            <li class="brand-logo"><picture><source srcset="assets/img/marcas/nestle.webp" type="image/webp"><img class="logo-nestle" src="assets/img/marcas/nestle.png" alt="Nestlé" width="309" height="320" loading="lazy"></picture></li>
+            <li class="brand-logo"><picture><source srcset="assets/img/marcas/evercrisp.webp" type="image/webp"><img class="logo-evercrisp" src="assets/img/marcas/evercrisp.png" alt="Evercrisp" width="480" height="198" loading="lazy"></picture></li>
+            <li class="brand-logo"><picture><source srcset="assets/img/marcas/colombina.webp" type="image/webp"><img class="logo-colombina" src="assets/img/marcas/colombina.png" alt="Colombina" width="480" height="206" loading="lazy"></picture></li>
+          </ul>
+        </div>
       </div>
     </section>
 
     <!-- A QUIÉN ABASTECEMOS -->
-    <section class="section" id="clientes" aria-labelledby="clientes-titulo">
+    <section class="section section--white" id="clientes" aria-labelledby="clientes-titulo">
       <div class="container clients-grid">
         <div class="clients-photo logo-panel reveal">
           <img src="assets/logo/comercial-lafertte-logo.svg" alt="Comercial Lafertte" width="320" height="162" loading="lazy">
@@ -213,7 +235,7 @@
 
     <!-- CÓMO TRABAJAMOS -->
     <!-- [VALIDAR]: estos puntos son una propuesta de redacción. Ajustarlos a lo que la empresa realmente cumple. -->
-    <section class="section section--white" id="como-trabajamos" aria-labelledby="como-titulo">
+    <section class="section section--tint" id="como-trabajamos" aria-labelledby="como-titulo">
       <div class="container split">
         <div class="split-head">
           <h2 id="como-titulo">Así trabajamos.</h2>
@@ -300,6 +322,11 @@
       </nav>
       <div class="footer-contact">
         <p><a href="mailto:comercializadoralafertte@gmail.com">comercializadoralafertte@gmail.com</a><br><a href="tel:+56935454222">+56 9 3545 4222</a></p>
+        <ul class="footer-social">
+          <li><a href="https://www.facebook.com/comercializadoralafertte/" target="_blank" rel="noopener" aria-label="Facebook de Comercial Lafertte"><svg class="icon icon-social" aria-hidden="true" viewBox="0 0 24 24"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a></li>
+          <li><a href="https://www.instagram.com/comercial_lafertte/" target="_blank" rel="noopener" aria-label="Instagram de Comercial Lafertte"><svg class="icon icon-social icon-ig" aria-hidden="true" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.3"/><circle class="icon-ig-dot" cx="17.6" cy="6.4" r="1.2"/></svg></a></li>
+          <li><a class="js-whatsapp" href="https://wa.me/56935454222" data-wa-text="Hola, quiero hacer una consulta a Comercial Lafertte." target="_blank" rel="noopener" aria-label="WhatsApp de Comercial Lafertte"><svg class="icon icon-social" aria-hidden="true" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a></li>
+        </ul>
       </div>
     </div>
     <div class="container footer-bottom">
