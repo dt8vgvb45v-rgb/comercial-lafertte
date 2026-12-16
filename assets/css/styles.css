@@ -34,6 +34,8 @@
   --ink: #18181b;
   --ink-soft: #52525b;
   --line: #e5e7eb;
+  --tint: #eef2f9;          /* azul marino muy claro, solo en "Así trabajamos" */
+  --tint-line: #d3dbeb;
 
   --font-title: "Lora", Georgia, "Times New Roman", serif;
   --font-body: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
@@ -357,6 +359,9 @@ picture { display: block; }
 /* ---------- Secciones ---------- */
 .section { padding: var(--section-y) 0; }
 .section--white { background: var(--white); }
+.section--tint { background: var(--tint); }
+.section--tint .index-list,
+.section--tint .index-list li { border-color: var(--tint-line); }
 
 .prose p { max-width: 38rem; }
 
