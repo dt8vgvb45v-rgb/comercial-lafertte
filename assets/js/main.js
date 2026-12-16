@@ -68,6 +68,71 @@
     items.forEach(function (el) { el.classList.add("is-visible"); });
   }
 
+  /* Carrusel de marcas: duplica los logos para que avancen sin cortes */
+  var carousels = document.querySelectorAll(".js-carousel");
+  var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!reduceMotion && "IntersectionObserver" in window) {
+    carousels.forEach(function (box) {
+      var track = box.querySelector(".brand-track");
+      var originals = Array.prototype.slice.call(track.children);
+      var section = box.closest("section");
+      var pauseBtn = section ? section.querySelector(".brand-pause") : null;
+      var built = false;
+      var lastWidth = 0;
+
+      function build() {
+        Array.prototype.slice.call(track.querySelectorAll("[data-clone]")).forEach(function (el) { el.remove(); });
+        var slot = originals[0].getBoundingClientRect().width;
+        var setWidth = slot * originals.length;
+        if (!setWidth) return;
+        var copies = Math.max(1, Math.ceil(box.clientWidth / setWidth));
+        var total = copies * 2;
+        for (var i = 1; i < total; i++) {
+          originals.forEach(function (li) {
+            var c = li.cloneNode(true);
+            c.setAttribute("data-clone", "");
+            c.setAttribute("aria-hidden", "true");
+            c.querySelectorAll("img").forEach(function (img) { img.alt = ""; img.removeAttribute("loading"); });
+            track.appendChild(c);
+          });
+        }
+        box.style.setProperty("--brand-dur", Math.round(setWidth * copies / 45) + "s");
+        box.classList.add("is-ready");
+        lastWidth = box.clientWidth;
+        built = true;
+      }
+
+      var co = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            if (!built) build();
+            box.classList.add("is-running");
+            if (pauseBtn) pauseBtn.hidden = false;
+          } else {
+            box.classList.remove("is-running");
+          }
+        });
+      }, { rootMargin: "200px 0px" });
+      co.observe(box);
+
+      var resizeTimer;
+      window.addEventListener("resize", function () {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(function () {
+          if (built && box.clientWidth !== lastWidth) build();
+        }, 200);
+      });
+
+      if (pauseBtn) {
+        pauseBtn.addEventListener("click", function () {
+          var paused = box.classList.toggle("is-paused");
+          pauseBtn.classList.toggle("is-paused", paused);
+          pauseBtn.textContent = paused ? "Continuar" : "Pausar";
+        });
+      }
+    });
+  }
+
   /* Efecto que se repite al bajar o subir (logos de marcas) */
   var replay = document.querySelectorAll(".js-replay");
   if ("IntersectionObserver" in window) {
