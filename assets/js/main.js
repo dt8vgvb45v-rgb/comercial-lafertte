@@ -75,8 +75,6 @@
     carousels.forEach(function (box) {
       var track = box.querySelector(".brand-track");
       var originals = Array.prototype.slice.call(track.children);
-      var section = box.closest("section");
-      var pauseBtn = section ? section.querySelector(".brand-pause") : null;
       var built = false;
       var lastWidth = 0;
 
@@ -107,7 +105,6 @@
           if (entry.isIntersecting) {
             if (!built) build();
             box.classList.add("is-running");
-            if (pauseBtn) pauseBtn.hidden = false;
           } else {
             box.classList.remove("is-running");
           }
@@ -122,14 +119,6 @@
           if (built && box.clientWidth !== lastWidth) build();
         }, 200);
       });
-
-      if (pauseBtn) {
-        pauseBtn.addEventListener("click", function () {
-          var paused = box.classList.toggle("is-paused");
-          pauseBtn.classList.toggle("is-paused", paused);
-          pauseBtn.textContent = paused ? "Continuar" : "Pausar";
-        });
-      }
     });
   }
 
