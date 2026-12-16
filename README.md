@@ -9,7 +9,7 @@ Sitio web informativo de **Comercial Lafertte**, distribuidora de Iquique, Chile
 
 ## Contenido
 - **Rubros:** abarrotes, confites, bebidas y otros productos. (También distribuyen cigarros, pero por decisión de la empresa no se mencionan en el sitio.)
-- **Marcas en el sitio (con logo, en carrusel):** Carozzi, CCU, Costa, Nestlé, Ambrosoli, Arcor, Evercrisp y Colombina. Para agregar una, se suma su logo en `assets/img/marcas/` (.webp y .png) y una línea `<li>` en la sección Marcas, con una altura propia en `styles.css` para que se vea del mismo tamaño que las demás.
+- **Marcas en el sitio (con logo, en carrusel):** Carozzi, Costa, Ambrosoli, Arcor, CCU, Nestlé, Evercrisp y Colombina (en ese orden, pedido por Luciano). Para agregar una, se suma su logo en `assets/img/marcas/` (.webp y .png) y una línea `<li>` en la sección Marcas, con una altura propia en `styles.css` para que se vea del mismo tamaño que las demás.
 - **Clientes objetivo:** almacenes y minimarkets, empresas, minería de Tarapacá y sector público.
 - **Secciones sugeridas:** Inicio, Nosotros, Marcas, Clientes, Contacto.
 
