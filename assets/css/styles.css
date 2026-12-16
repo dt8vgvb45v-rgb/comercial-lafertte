@@ -416,6 +416,13 @@ picture { display: block; }
 }
 .index-list h3 { margin-bottom: .35rem; }
 .index-list p { margin: 0; color: var(--ink-soft); }
+.product-wa {
+  display: inline-flex; align-items: center; gap: .45rem;
+  margin-top: .7rem; font-size: .92rem; font-weight: 600;
+  color: var(--navy); text-decoration: none;
+}
+.product-wa .icon-social { width: 17px; height: 17px; }
+.product-wa:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 @media (max-width: 860px) {
   .split { grid-template-columns: 1fr; }
@@ -602,6 +609,12 @@ picture { display: block; }
 }
 .footer-name { font-family: var(--font-title); font-size: 1.3rem; color: var(--white); margin-bottom: .5rem; }
 .footer-links { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
+.footer-social { list-style: none; margin: 1rem 0 0 -.5rem; padding: 0; display: flex; gap: .25rem; }
+.footer-social a {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 40px; height: 40px; border-radius: var(--radius);
+}
+.footer-social a:hover { color: var(--white); background: rgba(255,255,255,.08); }
 .footer-bottom { padding-top: 1.5rem; font-size: .85rem; color: #9aa6c4; }
 .footer-bottom p { margin: 0; }
 
