@@ -1,0 +1,10 @@
+// Configuración para publicar el sitio en Cloudflare Workers (archivos estáticos).
+// No hay paso de build: se publican los archivos de la raíz del repositorio.
+{
+  "name": "comercializadoralafertte",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  }
+}

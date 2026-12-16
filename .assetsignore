@@ -1,0 +1,8 @@
+# Archivos del repositorio que no se publican en el sitio
+.git
+.github
+.wrangler
+node_modules
+wrangler.jsonc
+README.md
+PENDIENTES.md
